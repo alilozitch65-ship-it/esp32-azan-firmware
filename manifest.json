@@ -1,5 +1,5 @@
 {
-  "version": "V18-OTA-4",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware.bin.bin",
-  "md5": "750098A6357774F0B60118348C10E4CD"
+  "version": "V19-GLOBAL-LOCATION",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v19.bin",
+  "md5": "3F896BA2872B06252CCBDF44E57BF6F7"
 }
