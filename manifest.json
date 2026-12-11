@@ -1,5 +1,5 @@
 {
-  "version": "V18-OTA-5-ROLLBACK-TEST",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/rollback-test.bin",
-  "md5": "C0CF071172C05CE6E39861F293F95FF7"
+  "version": "V18-OTA-4",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware.bin.bin",
+  "md5": "750098A6357774F0B60118348C10E4CD"
 }
