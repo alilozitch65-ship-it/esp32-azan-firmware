@@ -1,5 +1,5 @@
 {
-  "version": "V19-GLOBAL-LOCATION",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v19.bin",
-  "md5": "3F896BA2872B06252CCBDF44E57BF6F7"
+  "version": "V20-GLOBAL-SMART-GEOLOCATION",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v20.bin",
+  "md5": "6C29695828522196483AC9C502833F32"
 }
