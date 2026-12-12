@@ -1,5 +1,5 @@
 {
-  "version": "V21.2-DIAGNOSTICS-EVENT-LOG",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-2.bin",
-  "md5": "07386B61074BCF8767BA2160E9E3F89D"
+  "version": "V21.2.1-DIAGNOSTICS-JSON-FIX",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-2-1.bin",
+  "md5": "13856B49D0489471D23829A5E061FDBF"
 }
