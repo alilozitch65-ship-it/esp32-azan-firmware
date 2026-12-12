@@ -1,5 +1,5 @@
 {
-  "version": "V21.3-MISHKAT-RADIO3-THEMES",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-3.bin",
-  "md5": "372F02D0026FEE89C68CF3F7A6E2B8EA"
+  "version": "V21.3.2-MISHKAT-CENTRAL-CLOCK-VOLUME",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-3-2.bin",
+  "md5": "67B88A9DB3EC64CE474A735491059DDB"
 }
