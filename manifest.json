@@ -1,5 +1,5 @@
 {
-  "version": "V21.5.2-MISHKAT-DNS-DIAG",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-2-global-net.bin",
-  "md5": "A8102A6D006D95B2091D521FA924FCE0"
+  "version": "V21.5.3-MISHKAT-ADHAN-TFT-FIX",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-3-adhan-tft-fix.bin",
+  "md5": "ABF7E68C00ED1DDC096A28276120BABA"
 }
