@@ -1,5 +1,5 @@
 {
-  "version": "V21.4.1-MISHKAT-SCREEN3",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-4-1.bin",
-  "md5": "27517E08F6BD1C36E02C6507F9D5C28B"
+  "version": "V21.5-MISHKAT-GLOBAL-NET",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-global-net.bin",
+  "md5": "F2CEF11AD13B3F12D782FFB51F3663D0"
 }
