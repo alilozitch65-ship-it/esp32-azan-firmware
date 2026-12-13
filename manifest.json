@@ -1,5 +1,5 @@
 {
-  "version": "V21.3.2-MISHKAT-CENTRAL-CLOCK-VOLUME",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-3-2.bin",
-  "md5": "67B88A9DB3EC64CE474A735491059DDB"
+  "version": "V21.4-MISHKAT-CLOCK-OSD",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-4.bin",
+  "md5": "7758E76D1972F9613CF822F26211DF34"
 }
