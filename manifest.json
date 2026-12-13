@@ -1,5 +1,5 @@
 {
-  "version": "V21.4-MISHKAT-CLOCK-OSD",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-4.bin",
-  "md5": "7758E76D1972F9613CF822F26211DF34"
+  "version": "V21.4.1-MISHKAT-SCREEN3",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-4-1.bin",
+  "md5": "27517E08F6BD1C36E02C6507F9D5C28B"
 }
