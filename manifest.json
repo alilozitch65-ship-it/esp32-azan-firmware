@@ -1,6 +1,5 @@
-
 {
-  "version": "V21.5.4-MISHKAT-MOBILE-UI",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-4-mobile-ui.bin",
-  "md5": "64FA56ECA3377D7AD5989741AF5A1BD7"
+  "version": "V21.5.3-MISHKAT-GLOBAL",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-3-mishkat-global.bin",
+  "md5": "4C218B7B6A90C4FA1939F213C634AD1A"
 }
