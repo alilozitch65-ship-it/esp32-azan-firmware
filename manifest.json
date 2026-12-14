@@ -1,5 +1,6 @@
+
 {
-  "version": "V21.5.3-MISHKAT-ADHAN-TFT-FIX",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-3-adhan-tft-fix.bin",
-  "md5": "ABF7E68C00ED1DDC096A28276120BABA"
+  "version": "V21.5.4-MISHKAT-MOBILE-UI",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21-5-4-mobile-ui.bin",
+  "md5": "64FA56ECA3377D7AD5989741AF5A1BD7"
 }
