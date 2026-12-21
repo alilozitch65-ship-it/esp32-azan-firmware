@@ -1,6 +1,6 @@
 
 {
-  "version": "V21.5.8.21-MISHKAT-ADHAN-CARDS",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.21.bin",
-  "md5": "5B8F1BA6D3CCF59DE7386EDE46EDAE87"
+  "version": "V21.5.8.23-MISHKAT-PER-PRAYER-ADHAN",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.23.bin",
+  "md5": "0A4F36C697EED50CF28BC4D8F9FF1708"
 }
