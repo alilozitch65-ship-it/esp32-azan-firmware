@@ -1,6 +1,7 @@
 
+
 {
-  "version": "V21.5.8.23-MISHKAT",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.23.bin",
-  "md5": "0A4F36C697EED50CF28BC4D8F9FF1708"
+  "version": "V21.5.8.24-MISHKAT",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.24.bin",
+  "md5": "6D6A185B499E5304FB55D5353688CFD7"
 }
