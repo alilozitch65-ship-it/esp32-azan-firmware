@@ -1,5 +1,5 @@
 {
-  "version": "V21.5.8.30-PER-PRAYER-VOLUME",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.30-per-prayer-volume.bin",
-  "md5": "49D770060CFC8C01778E81EBBF04E997"
+  "version": "V21.5.8.33-TIMEAPI-RESPONSE-FIX",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.33-timeapi-response-fix.bin",
+  "md5": "F27DED9334CF422A276CDE169E9EBD0D"
 }
