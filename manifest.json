@@ -1,5 +1,5 @@
 {
-  "version": "V21.5.8.34-UOIF-FRANCE",
-  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v21.5.8.34-UOIF-FRANCE.bin",
-  "md5": "3B8B0651C5E8294711980D83A0AF610E"
+  "version": "V22.0.3",
+  "firmware_url": "https://raw.githubusercontent.com/alilozitch65-ship-it/esp32-azan-firmware/main/firmware-v22.0.3.bin",
+  "md5": "e0b63db2af0e56275b12600fb9f10804"
 }
